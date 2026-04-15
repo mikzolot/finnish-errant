@@ -22,7 +22,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from src.evaluation.finnish_errant import FinnishERRANT
+from finnish_errant import FinnishERRANT
 
 
 def load_predictions(path: Path):
